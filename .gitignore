@@ -1,0 +1,35 @@
+# Secrets (keep local only)
+.env
+.env.*
+**/settings.local.json
+
+# Claude Code runtime artifacts
+backups/
+file-history/
+ide/
+projects/
+session-env/
+sessions/
+shell-snapshots/
+.last-cleanup
+
+# Dependencies and virtual environments
+node_modules/
+**/node_modules/
+.venv/
+**/.venv/
+
+# Python junk
+__pycache__/
+**/__pycache__/
+*.pyc
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+tmp/
